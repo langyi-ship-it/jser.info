@@ -45,6 +45,29 @@
                 "security"
             ],
             "relatedLinks": []
+        },
+        {
+            "date": "2026-12-05T23:16:13.076Z",
+            "title": "tinybrowser-dev/tinybrowser: A pretty tiny browser you can embed anywhere.",
+            "url": "https://github.com/tinybrowser-dev/tinybrowser",
+            "content": "組み込み向けの実験的なヘッドレスブラウザ。\nChrome DevTools ProtocolとWebDriver Classic/BiDiに対応し、PlaywrightやSeleniumから操作できる。\nJavaScriptエンジンにはQuickJS-ngを使用し、レンダリングにはBlitzを使用している。\nWeb APIの実装は一部に限られ、描画は単発のスクリーンショットのみに対応している。",
+            "tags": [
+                "browser",
+                "WebAssembly",
+                "playwright",
+                "Selenium",
+                "servo"
+            ],
+            "relatedLinks": [
+                {
+                    "title": "Introducing tinybrowser",
+                    "url": "https://ericc.ch/posts/introducing-tinybrowser/"
+                },
+                {
+                    "title": "GitHub - DioxusLabs/blitz: A radically modular HTML/CSS rendering engine · GitHub",
+                    "url": "https://github.com/DioxusLabs/blitz"
+                }
+            ]
         }
     ]
 }
