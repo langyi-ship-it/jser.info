@@ -1,21 +1,90 @@
 {
-  "list": [
-    {
-      "date": "2026-12-02T06:34:23.820Z",
-      "title": "What Is Agent Browser and How Does It Work? · Cloudbrowser",
-      "url": "https://cloudbrowser.tv/blog/agent-browser",
-      "content": "Vercel Labsのagent-browserで検索フォームを操作する入門。\nアクセシビリティ情報に基づく要素参照で入力・クリックし、操作後のスナップショットを確認する。起動済みのChromeにCDPで接続してページのスナップショットを取得する例もある。",
-      "tags": [
-        "browser",
-        "Tools",
-        "article"
-      ],
-      "relatedLinks": [
+    "list": [
         {
-          "title": "CDP Mode | agent-browser",
-          "url": "https://agent-browser.dev/cdp-mode"
+            "date": "2026-12-02T06:34:23.820Z",
+            "title": "What Is Agent Browser and How Does It Work? · Cloudbrowser",
+            "url": "https://cloudbrowser.tv/blog/agent-browser",
+            "content": "Vercel Labsのagent-browserで検索フォームを操作する入門。\nアクセシビリティ情報に基づく要素参照で入力・クリックし、操作後のスナップショットを確認する。起動済みのChromeにCDPで接続してページのスナップショットを取得する例もある。",
+            "tags": [
+                "browser",
+                "Tools",
+                "article"
+            ],
+            "relatedLinks": [
+                {
+                    "title": "CDP Mode | agent-browser",
+                    "url": "https://agent-browser.dev/cdp-mode"
+                }
+            ]
+        },
+        {
+            "date": "2026-12-02T09:31:22.077Z",
+            "title": "Storybook 11",
+            "url": "https://storybook.js.org/blog/storybook-11/",
+            "content": "Storybook 11リリース。\nNode.js 22.12以上が必須となり、Create React AppプリセットとYarn Plug'n'Playのサポートを終了。\nAIエージェント向けの公式スキルとClaude Code/Codexプラグイン、ヘッドレスで利用できる`storybook tools`コマンドを追加。\n型安全なCSF 4のファクトリーAPI、変更されたストーリーを一覧で確認するUIレビューページを追加。",
+            "tags": [
+                "storybook",
+                "ReleaseNote",
+                "AI"
+            ],
+            "relatedLinks": []
+        },
+        {
+            "date": "2026-12-03T07:04:26.727Z",
+            "title": "Next.js 16.5 | Next.js",
+            "url": "https://nextjs.org/blog/next-16-5",
+            "content": "Next.js 16.5リリース。\n`use cache: remote`のキャッシュをデプロイ間で再利用する機能、`next build --analyze`、`prefetch=\"navigation\"`を追加。\n`next upgrade --ci`による自動更新の設定、実験的なGo Route Handlersと画像最適化のセーフモードを追加。\nTurbopackのビルド性能とメモリ使用量を改善し、ディスクキャッシュの自動削除をデフォルトで有効化。",
+            "tags": [
+                "Next.js",
+                "ReleaseNote"
+            ],
+            "relatedLinks": []
+        },
+        {
+            "date": "2026-12-05T00:44:22.846Z",
+            "title": "Announcing TypeScript 7.1 RC - TypeScript",
+            "url": "https://devblogs.microsoft.com/typescript/announcing-typescript-7-1-rc/",
+            "content": "TypeScript 7.1 RCリリース。\nアンビエントモジュール宣言でのImport Attributes、`import source`/`import.source()`、`--target es2026`をサポート。\n`typescript/sync`/`typescript/async`などの新しいAPI、独自形式のファイルを型チェックするContent Mappersを追加。\nBetaからは`--disableDynamicImportExtensionRewriting`の追加、実験的なWebAssemblyパッケージの公開など。\nビルドや型チェックのパフォーマンスとメモリ使用量を改善など",
+            "tags": [
+                "TypeScript",
+                "ReleaseNote"
+            ],
+            "relatedLinks": []
+        },
+        {
+            "date": "2026-12-05T00:54:53.858Z",
+            "title": "pnpm 12.27.0 | pnpm",
+            "url": "https://pnpm.io/blog/releases/12.27.0",
+            "content": "pnpm 12.27.0リリース。\nGitHub ReleasesからCLIツールをインストールする`gh-release:`プロトコルと`ghReleaseTools`設定を追加。\n`aqua:`でgzip圧縮された実行ファイルと`.tar.xz`形式に対応、Windowsで`node_modules/.bin`に`.exe`を追加するように変更など",
+            "tags": [
+                "pnpm",
+                "ReleaseNote",
+                "security"
+            ],
+            "relatedLinks": []
+        },
+        {
+            "date": "2026-12-05T23:16:13.076Z",
+            "title": "tinybrowser-dev/tinybrowser: A pretty tiny browser you can embed anywhere.",
+            "url": "https://github.com/tinybrowser-dev/tinybrowser",
+            "content": "組み込み向けの実験的なヘッドレスブラウザ。\nChrome DevTools ProtocolとWebDriver Classic/BiDiに対応し、PlaywrightやSeleniumから操作できる。\nJavaScriptエンジンにはQuickJS-ngを使用し、レンダリングにはBlitzを使用している。\nWeb APIの実装は一部に限られ、描画は単発のスクリーンショットのみに対応している。",
+            "tags": [
+                "browser",
+                "WebAssembly",
+                "playwright",
+                "Selenium",
+                "servo"
+            ],
+            "relatedLinks": [
+                {
+                    "title": "Introducing tinybrowser",
+                    "url": "https://ericc.ch/posts/introducing-tinybrowser/"
+                },
+                {
+                    "title": "GitHub - DioxusLabs/blitz: A radically modular HTML/CSS rendering engine · GitHub",
+                    "url": "https://github.com/DioxusLabs/blitz"
+                }
+            ]
         }
-      ]
-    }
-  ]
+    ]
 }
